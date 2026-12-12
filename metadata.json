@@ -1,0 +1,7 @@
+{
+  "name": "Khmer AI Voice Studio",
+  "description": "Professional multi-character Khmer AI voiceover studio with high-fidelity 96kbps natural neural voices, studio mastering DSP, batch story AI translation all-at-once, true 8K cinema filter export, and exclusive sabalong brand and logo watermark management.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
